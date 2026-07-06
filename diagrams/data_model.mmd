@@ -1,0 +1,24 @@
+erDiagram
+    TRANSACTION ||--|| DEPARTMENT : belongs_to
+    TRANSACTION ||--|| PROGRAMME : part_of
+    TRANSACTION ||--|| SCOA_CATEGORY : classified_as
+    TRANSACTION {
+        string Transaction_ID PK
+        date Date
+        float Budget_Amount
+        float Expenditure_Amount
+        float Variance
+        float Variance_Percentage
+        int Compliance_Score
+        int Risk_Score
+    }
+    DEPARTMENT {
+        string Department_Name PK
+    }
+    PROGRAMME {
+        string Programme_Name PK
+        string Department_Name FK
+    }
+    SCOA_CATEGORY {
+        string Category_Name PK
+    }

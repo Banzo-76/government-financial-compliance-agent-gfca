@@ -1,0 +1,60 @@
+direction: right
+
+ProvincialTreasuryUser: User
+
+ReportingInterface: Reporting Interface {
+  shape: rectangle
+}
+
+GFCA_Core: GFCA Core {
+  shape: cylinder
+}
+
+RiskScoringEngine: "Risk Scoring Engine" {
+  shape: hexagon
+}
+
+TreasuryObservationEngine: "Treasury Observation Engine" {
+  shape: hexagon
+}
+
+RecommendationEngine: "Recommendation Engine" {
+  shape: hexagon
+}
+
+ADK_OrchestrationLayer: "ADK Orchestration Layer" {
+  shape: cloud
+}
+
+GoogleGemini: "Google Gemini (LLM)" {
+  shape: circle
+}
+
+FinancialSystems: "Government Financial Systems (ERP, Budget)" {
+  shape: square
+}
+
+DataLakeWarehouse: "Data Lake/Warehouse" {
+  shape: square
+}
+
+WordReportExporter: "Word Report Exporter" {
+  shape: document
+}
+
+ProvincialTreasuryUser -> ReportingInterface: Interacts via
+ReportingInterface -> GFCA_Core: Accesses
+GFCA_Core -> RiskScoringEngine: Orchestrates
+GFCA_Core -> TreasuryObservationEngine: Orchestrates
+GFCA_Core -> RecommendationEngine: Orchestrates
+
+RiskScoringEngine -> DataLakeWarehouse: Reads Financial Data
+TreasuryObservationEngine -> DataLakeWarehouse: Reads Financial Data
+RecommendationEngine -> DataLakeWarehouse: Reads Financial Data
+
+ADK_OrchestrationLayer -> GFCA_Core: Manages Workflow
+GoogleGemini -> ADK_OrchestrationLayer: Provides LLM Capabilities
+
+FinancialSystems -> DataLakeWarehouse: Ingests Data
+GFCA_Core -> WordReportExporter: Generates Reports
+WordReportExporter -> ReportingInterface: Delivers Reports

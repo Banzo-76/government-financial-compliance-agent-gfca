@@ -1,0 +1,33 @@
+graph TD
+    subgraph GFCA Agents
+        A[Data Ingestion Agent] --> B(Risk Assessment Agent)
+        B --> C(Compliance Monitoring Agent)
+        C --> D(Observation Generation Agent)
+        D --> E(Recommendation Agent)
+        E --> F(Reporting Agent)
+    end
+
+    subgraph Orchestration
+        ADK[ADK Orchestration Layer]
+        ADK --> A
+        ADK --> B
+        ADK --> C
+        ADK --> D
+        ADK --> E
+        ADK --> F
+    end
+
+    subgraph LLM
+        Gemini[Google Gemini]
+        Gemini --> ADK
+    end
+
+    subgraph Data
+        DataLake[Data Lake/Warehouse]
+        A --> DataLake
+        B --> DataLake
+        C --> DataLake
+        D --> DataLake
+        E --> DataLake
+        F --> DataLake
+    end

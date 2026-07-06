@@ -1,0 +1,63 @@
+direction: right
+
+PresentationLayer: "Presentation Layer" {
+  shape: rectangle
+}
+
+ApplicationLayer: "Application Layer" {
+  shape: rectangle
+}
+
+AIServicesLayer: "AI Services Layer" {
+  shape: rectangle
+}
+
+DataAccessLayer: "Data Access Layer" {
+  shape: rectangle
+}
+
+DataManagementLayer: "Data Management Layer" {
+  shape: rectangle
+}
+
+ExternalSystems: "External Systems" {
+  shape: square
+}
+
+PresentationLayer -> ApplicationLayer: Requests/Displays
+ApplicationLayer -> AIServicesLayer: Invokes AI Functions
+ApplicationLayer -> DataAccessLayer: Data Operations
+DataAccessLayer -> DataManagementLayer: Manages Data
+DataManagementLayer -> ExternalSystems: Ingests/Exports
+
+subgraph ApplicationLayer {
+  AgentOrchestrator: "Agent Orchestrator"
+}
+
+subgraph AIServicesLayer {
+  RiskScoring: "Risk Scoring"
+  ObservationGeneration: "Observation Generation"
+  RecommendationDrafting: "Recommendation Drafting"
+  NarrativeBuilding: "Narrative Building"
+  ExecutiveSummary: "Executive Summary"
+}
+
+subgraph DataManagementLayer {
+  DataLakeWarehouse: "Data Lake/Warehouse"
+  MetadataRepository: "Metadata Repository"
+}
+
+ApplicationLayer -> AgentOrchestrator
+AgentOrchestrator -> RiskScoring
+AgentOrchestrator -> ObservationGeneration
+AgentOrchestrator -> RecommendationDrafting
+AgentOrchestrator -> NarrativeBuilding
+AgentOrchestrator -> ExecutiveSummary
+
+RiskScoring -> DataLakeWarehouse
+ObservationGeneration -> DataLakeWarehouse
+RecommendationDrafting -> DataLakeWarehouse
+NarrativeBuilding -> DataLakeWarehouse
+ExecutiveSummary -> DataLakeWarehouse
+
+DataLakeWarehouse -> MetadataRepository: Manages Metadata

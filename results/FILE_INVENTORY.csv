@@ -1,0 +1,101 @@
+Original file,Category,Disposition,Destination,Reason
+00_Master_Narrative/COMPETITION_MASTER_NARRATIVE.md,Documentation,Included,docs/PROJECT_NARRATIVE.md,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+01_Submission/FINAL_SUBMISSION_CHECKLIST.md,Documentation,Removed,,Removed as an internal completion checklist.
+01_Submission/JUDGES_SCORING_STRATEGY.md,Documentation,Removed,,Removed as internal judging strategy rather than judge-facing evidence.
+01_Submission/KAGGLE_SUBMISSION_TEXT.md,Documentation,Included,submission/KAGGLE_WRITEUP.md,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+02_Documentation/01_Executive_Project_Charter.md,Documentation,Removed,,"Removed as extended strategic, branding, process, or future-state documentation that duplicates the concise judge-facing narrative."
+02_Documentation/02_Competition_Submission_Package.md,Documentation,Removed,,"Removed as extended strategic, branding, process, or future-state documentation that duplicates the concise judge-facing narrative."
+02_Documentation/03_Enterprise_Architecture_Pack.md,Documentation,Removed,,"Removed as extended strategic, branding, process, or future-state documentation that duplicates the concise judge-facing narrative."
+02_Documentation/04_Treasury_Business_Process_Pack.md,Documentation,Removed,,"Removed as extended strategic, branding, process, or future-state documentation that duplicates the concise judge-facing narrative."
+02_Documentation/05_Synthetic_Treasury_Demonstration_Dataset.md,Documentation,Removed,,"Removed as extended strategic, branding, process, or future-state documentation that duplicates the concise judge-facing narrative."
+02_Documentation/06_Provincial_Treasury_AI_Strategy_2030.md,Documentation,Removed,,"Removed as extended strategic, branding, process, or future-state documentation that duplicates the concise judge-facing narrative."
+02_Documentation/07_Competition_Presentation_Content.md,Documentation,Removed,,"Removed as extended strategic, branding, process, or future-state documentation that duplicates the concise judge-facing narrative."
+02_Documentation/08_Project_Branding_Pack.md,Documentation,Removed,,"Removed as extended strategic, branding, process, or future-state documentation that duplicates the concise judge-facing narrative."
+02_Documentation/09_Agents_for_Business_Judges_Pack.md,Documentation,Removed,,"Removed as extended strategic, branding, process, or future-state documentation that duplicates the concise judge-facing narrative."
+02_Documentation/PRODUCT_REQUIREMENTS.md,Documentation,Included,docs/PRODUCT_REQUIREMENTS.md,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+03_Architecture/ADK_AGENT_DESIGN.md,Diagrams,Included,docs/ADK_AGENT_DESIGN.md,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+03_Architecture/ARCHITECTURE_OVERVIEW.md,Diagrams,Included,docs/ARCHITECTURE_OVERVIEW.md,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+03_Architecture/agent_architecture.mmd,Diagrams,Included,diagrams/agent_architecture.mmd,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+03_Architecture/budget_compliance_current.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/budget_compliance_future.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/component_architecture.mmd,Diagrams,Included,diagrams/component_architecture.mmd,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+03_Architecture/data_architecture.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/data_model.mmd,Diagrams,Included,diagrams/data_model.mmd,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+03_Architecture/deployment_architecture.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/executive_reporting_current.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/executive_reporting_future.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/expenditure_monitoring_current.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/expenditure_monitoring_future.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/governance_architecture.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/logical_architecture.d2,Diagrams,Included,diagrams/logical_architecture.d2,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+03_Architecture/observation_generation_current.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/observation_generation_future.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/recommendation_development_current.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/recommendation_development_future.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/risk_assessment_current.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/risk_assessment_future.mmd,Diagrams,Removed,,Removed as a secondary or future-state diagram; the core architecture set is retained.
+03_Architecture/security_architecture.mmd,Diagrams,Included,diagrams/security_architecture.mmd,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+03_Architecture/solution_architecture.d2,Diagrams,Included,diagrams/solution_architecture.d2,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+04_Demo/DEMO_SCRIPT.md,Documentation,Included,submission/DEMO_SCRIPT.md,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+04_Demo/DEMO_STORYBOARD.md,Documentation,Included,docs/DEMO_STORYBOARD.md,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+05_Data/DATA_DICTIONARY.md,Datasets,Included,data/DATA_DICTIONARY.md,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+05_Data/generate_sample_dataset.py,Source code,Included,data/generate_sample_dataset.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+05_Data/sample_government_expenditure.csv,Datasets,Included,data/sample_government_expenditure.csv,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/.gitignore,Source code,Removed,,"Removed because it is not essential to judge execution, reproducibility, architecture, data, presentation, or results."
+06_Code/agent/__init__.py,Source code,Included,source/agent/__init__.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/agent/treasury_capstone_agent/__init__.py,Source code,Included,source/agent/treasury_capstone_agent/__init__.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/agent/treasury_capstone_agent/agent.py,Source code,Included,source/agent/treasury_capstone_agent/agent.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/data_loader.py,Source code,Included,source/data_loader.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/data_validator.py,Source code,Included,source/data_validator.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/department_profiler.py,Source code,Included,source/department_profiler.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/programme_profiler.py,Source code,Included,source/programme_profiler.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/recommendation_engine.py,Source code,Included,source/recommendation_engine.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/report_formatter.py,Source code,Included,source/report_formatter.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/requirements.txt,Source code,Removed,,Replaced by a complete root requirements.txt that adds the missing ADK and test dependencies.
+06_Code/risk_scoring.py,Source code,Included,source/risk_scoring.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/run_agent.py,Source code,Included,source/run_agent.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/tests/test_adk_import.py,Source code,Included,tests/test_adk_import.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/tests/test_risk_scoring.py,Source code,Included,tests/test_risk_scoring.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+06_Code/treasury_observation_engine.py,Source code,Included,source/treasury_observation_engine.py,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+07_Presentation/GFCA_Competition_Presentation_Manus_Draft.pptx,Presentation,Included,presentation/GFCA_Competition_Presentation.pptx,"Directly supports judge evaluation, reproducibility, architecture, data, documentation, or presentation."
+08_Manus_Reference/01_Executive_Project_Charter.md,Documentation,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/02_Competition_Submission_Package.md,Documentation,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/03_Enterprise_Architecture_Pack.md,Documentation,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/04_Treasury_Business_Process_Pack.md,Documentation,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/05_Synthetic_Treasury_Demonstration_Dataset.md,Documentation,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/06_Provincial_Treasury_AI_Strategy_2030.md,Documentation,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/07_Competition_Presentation_Content.md,Documentation,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/08_Project_Branding_Pack.md,Documentation,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/09_Agents_for_Business_Judges_Pack.md,Documentation,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/1 - Government Financial Compliance Agent (GFCA).md,Documentation,Removed,,Removed as Manus reference or exploratory material not required to run or evaluate the prototype.
+08_Manus_Reference/Government Financial Compliance Agent (GFCA).pptx,Presentation,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/README.md,Documentation,Removed,,Removed as Manus reference or exploratory material not required to run or evaluate the prototype.
+08_Manus_Reference/agent_architecture.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/budget_compliance_current.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/budget_compliance_future.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/component_architecture.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/data_architecture.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/data_model.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/deployment_architecture.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/executive_reporting_current.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/executive_reporting_future.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/expenditure_monitoring_current.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/expenditure_monitoring_future.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/generate_dataset.py,Source code,Removed,,"Removed because a smaller, directly used synthetic dataset and generator are retained in data/."
+08_Manus_Reference/governance_architecture.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/logical_architecture.d2,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/observation_generation_current.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/observation_generation_future.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/pasted_content.txt,Documentation,Removed,,Removed as prompt/drafting residue not intended for judges.
+08_Manus_Reference/recommendation_development_current.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/recommendation_development_future.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/research_notes.md,Documentation,Removed,,Removed as internal research notes rather than a final submission artefact.
+08_Manus_Reference/risk_assessment_current.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/risk_assessment_future.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/security_architecture.mmd,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+08_Manus_Reference/solution_architecture.d2,Diagrams,Removed,,Removed as an exact duplicate of material retained elsewhere in the original project.
+09_Evidence/DAY_01_COMPLETED.md,Documentation,Removed,,"Removed as internal course-progress or test-planning evidence, superseded by the final validation report."
+09_Evidence/TEST_PLAN.md,Documentation,Removed,,"Removed as internal course-progress or test-planning evidence, superseded by the final validation report."
+10_Checklists/RELEASE_CHECKLIST.md,Documentation,Removed,,Removed as an internal release checklist.
+MANIFEST.md,Documentation,Removed,,Replaced by a new distribution-specific README and manifest aligned to the cleaned structure.
+README.md,Documentation,Removed,,Replaced by a new distribution-specific README and manifest aligned to the cleaned structure.

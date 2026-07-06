@@ -1,0 +1,22 @@
+graph TD
+    subgraph User Access
+        A[User Auth MFA] --> B(RBAC)
+    end
+
+    subgraph Application Security
+        B --> C(API Gateway)
+        C --> D(Internal Services)
+        D --> E(Data Encryption)
+    end
+
+    subgraph Data Security
+        E --> F[Data Lake/Warehouse]
+        F --> G(Access Policies)
+        G --> H(Vulnerability Assessments)
+    end
+
+    subgraph Monitoring & Compliance
+        E --> I(Audit Logging)
+        I --> J(Security Audits)
+        J --> K(Compliance Standards)
+    end

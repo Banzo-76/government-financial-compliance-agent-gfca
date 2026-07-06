@@ -1,0 +1,4 @@
+# Runtime and validation dependencies
+pandas>=2.0,<3.0
+google-adk>=2.0,<3.0
+pytest>=8,<10
